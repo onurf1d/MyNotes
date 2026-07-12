@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA445FF3-E588-4C19-A0D2-9E8ABCF8CD39}|MyNotes\\MyNotes.csproj|c:\\users\\lenovo\\source\\repos\\mynotes\\mynotes\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA445FF3-E588-4C19-A0D2-9E8ABCF8CD39}|MyNotes\\MyNotes.csproj|solutionrelative:mynotes\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA445FF3-E588-4C19-A0D2-9E8ABCF8CD39}|MyNotes\\MyNotes.csproj|c:\\users\\lenovo\\source\\repos\\mynotes\\mynotes\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DA445FF3-E588-4C19-A0D2-9E8ABCF8CD39}|MyNotes\\MyNotes.csproj|solutionrelative:mynotes\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA445FF3-E588-4C19-A0D2-9E8ABCF8CD39}|MyNotes\\MyNotes.csproj|c:\\users\\lenovo\\source\\repos\\mynotes\\mynotes\\mynote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA445FF3-E588-4C19-A0D2-9E8ABCF8CD39}|MyNotes\\MyNotes.csproj|solutionrelative:mynotes\\mynote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyNote.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\MyNotes\\MyNote.cs",
+              "RelativeDocumentMoniker": "MyNotes\\MyNote.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\MyNotes\\MyNote.cs",
+              "RelativeToolTip": "MyNotes\\MyNote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:25:19.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\MyNotes\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MyNotes\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\MyNotes\\MainWindow.xaml",
+              "RelativeToolTip": "MyNotes\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-12T08:17:59.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\MyNotes\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MyNotes\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\MyNotes\\MyNotes\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MyNotes\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T08:17:58.648Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
